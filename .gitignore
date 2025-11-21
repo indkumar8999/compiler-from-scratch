@@ -1,0 +1,7 @@
+compiler
+*.hi
+*.o
+output
+
+
+.DS_Store
